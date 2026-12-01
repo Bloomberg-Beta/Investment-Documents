@@ -2,7 +2,7 @@
 
 ## Why we've published our investment documents
 
-*Note to the reader: This blog post assumes some understanding of venture finance. If terms like “preferred stock”, “convertible instruments” and “SAFEs” are new to you, we’d suggest reading a few primers first. For the definitive work on how VCs structure investments, we recommend [Venture Deals](https://bookshop.org/p/books/venture-deals-be-smarter-than-your-lawyer-and-venture-capitalist-brad-feld/7390385?ean=9781119594826&next=t&next=t) by Brad Feld and Jason Mendelson. Y Combinator also has an easy-to-digest [guide](https://www.ycombinator.com/blog/how-to-raise-a-seed-round/) on raising a Seed Round. For a primer on how post-money SAFEs work, see [Y Combinator’s Quick Start Guide](https://www.ycombinator.com/documents).*
+*Note to the reader: This blog post assumes some understanding of venture finance. If terms like “preferred stock”, “convertible instruments” and “SAFEs” are new to you, we’d suggest reading a few primers first. For the definitive work on how VCs structure investments, we recommend [Venture Deals](https://bookshop.org/p/books/venture-deals-be-smarter-than-your-lawyer-and-venture-capitalist-brad-feld/7390385?ean=9781119594826) by Brad Feld and Jason Mendelson. Y Combinator also has an easy-to-digest [guide](https://www.ycombinator.com/blog/how-to-raise-a-seed-round/) on raising a Seed Round. For a primer on how post-money SAFEs work, see [Y Combinator’s SAFE User Guide](https://www.ycombinator.com/safe).*
 
 Founders, who put it all on the line, deserve investors they can trust — and we believe transparency creates fertile soil for trust. It’s why we put our [operating manual](http://www.bloombergbeta.com/) online, and it’s also why we’ve decided to publish the documents we use as templates for our Series Seed investments, as well as our side letter for Simple Agreements for Future Equity (SAFEs).
 
@@ -22,11 +22,11 @@ In this post, we’ll share our thoughts on:
 
 We stand on the shoulders of giants. We want to thank the organizations which have done our industry a service by creating (and publishing) the starting versions of these legal documents:
 
-* Our equity templates are based on [Fenwick’s Series Seed documents](http://www.seriesseed.com/) which have been openly distributed for years. ([Cooley](https://github.com/CooleyLLP/seriesseed) has also contributed their own version.)
+* Our equity templates are based on [Fenwick’s Series Seed documents](https://github.com/seriesseed/equity) which have been openly distributed for years. ([Cooley](https://github.com/CooleyLLP/seriesseed) has also contributed their own version.)
  
-* Our SAFE side letter accompanies Y Combinator’s updated [SAFE documents](https://www.ycombinator.com/documents/). YC’s investment documents have [continued to evolve](https://www.ycombinator.com/blog/new-standard-deal/), and we share their commitment to explain the structure behind our investments. 
+* Our SAFE side letter accompanies Y Combinator’s updated [SAFE documents](https://www.ycombinator.com/safe). YC’s investment documents have [continued to evolve](https://www.ycombinator.com/blog/new-standard-deal/), and we share their commitment to explain the structure behind our investments. 
 
-* The National Venture Capital Association (NVCA) has published [its forms](https://nvca.org/resources/model-legal-documents/) for more than 20 years. These documents are a great reference, and many of them serve as a useful standard in negotiations. However for the seed-stage deals where we invest, we find that a lighter-weight template is more appropriate.
+* The National Venture Capital Association (NVCA) has published [its forms](https://nvca.org/model-legal-documents/) for more than 20 years. These documents are a great reference, and many of them serve as a useful standard in negotiations. However for the seed-stage deals where we invest, we find that a lighter-weight template is more appropriate.
 
 It’s worth noting that many investment firms and law firms prefer to use their own versions of these documents. This can make closing a deal faster for investors (since they are already familiar with the terms), though diligent founders should ask what special terms a VC wants and why.
 
@@ -42,7 +42,7 @@ That said, all things being equal we prefer equity because:
 
 * **The company will end up issuing equity later anyway.** It’s no longer the case that an equity financing is much slower (or more expensive) than issuing a SAFE. By issuing equity immediately, founders avoid kicking the legal can down the road and having a greater total cost of investment from a two-step deal.
 
-* **Equity offers tax advantages through the Qualified Small Business Stock (QSBS) gain exclusion.** Section 1202 of the Internal Revenue Code [provides investors an opportunity](https://rsmus.com/what-we-do/services/tax/federal-tax/corporate-tax-services/understanding-the-qualified-small-business-stock-gain-exclusion.html) to avoid tax on some or all of the gain realized from the sale of some startup equity. For stock issued after July 4, 2025, the exclusion is 50% after three years, 75% after four, and 100% after five; older stock must be held more than five years. To qualify for this exclusion, an “interest” in a C corporation must be “stock” — many lawyers believe SAFEs don't qualify. (And while this tax advantage benefits us as investors, it has no direct benefit to founders — and also no cost.)
+* **Equity offers tax advantages through the Qualified Small Business Stock (QSBS) gain exclusion.** Section 1202 of the Internal Revenue Code [provides investors an opportunity](https://rsmus.com/insights/services/business-tax/obbba-tax-qsbs.html) to avoid tax on some or all of the gain realized from the sale of some startup equity. For stock issued after July 4, 2025, the exclusion is 50% after three years, 75% after four, and 100% after five; older stock must be held more than five years. To qualify for this exclusion, an “interest” in a C corporation must be “stock” — many lawyers believe SAFEs don't qualify. (And while this tax advantage benefits us as investors, it has no direct benefit to founders — and also no cost.)
 
 Nevertheless, there are some benefits to SAFEs and convertible notes:
 
